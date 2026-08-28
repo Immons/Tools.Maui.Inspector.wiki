@@ -28,6 +28,7 @@ app prints the panel's URL.
 
 - **[UI tests](UI-tests)** — Maestro and Appium: AutomationIds, mocks, a leak gate
 - **[HTTP API](HTTP-API)** — every endpoint the panel itself uses
+- **[Leak-hunting skill](Memory-and-leaks#the-leak-hunting-skill-claude-code)** — the method as a Claude Code skill
 
 ### The rest
 
